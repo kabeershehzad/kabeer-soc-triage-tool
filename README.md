@@ -97,4 +97,4 @@ Windows returned `SUCCESS: Sent termination signal to the process with PID 4324.
 ## Disclaimer
 This tool is created for **educational purposes and defensive lab practice** only. Run it only on systems you own or have permission to analyze.
 
-[Visit My GitHub Portfolio][
+[Visit My GitHub Portfolio][https://github.com/kabeershehzad/kabeer-soc-triage-tool/blob/main/Project%20Title_%20Kabeer%20SOC%20Triage%20Tool%20(Windows%20Host%20%26%20Network%20Triage%20Script).pdf]
