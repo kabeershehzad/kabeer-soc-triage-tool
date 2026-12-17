@@ -1,8 +1,5 @@
-# kabeer-soc-triage-tool
-Simple all-in-one Windows Batch &amp; PowerShell tool (soc.bat) for L1 SOC host triage: active connections, PID hashes/signatures, open ports, and non-Microsoft scheduled tasks.
 # Kabeer SOC Triage Tool
-
-A simple, all-in-one Windows Batch & PowerShell script (`soc.bat`) for **Tier-1 SOC Host & Network Triage**.
+Simple all-in-one Windows Batch &amp; PowerShell tool (soc.bat) for L1 SOC host triage: active connections, PID hashes/signatures, open ports, and non-Microsoft scheduled tasks.
 
 ## Why I Built This Tool
 When I started learning Blue Team and SOC Tier-1 work, I always had to type many different commands in Command Prompt and PowerShell to check one computer. For example, I used `netstat` for connections, other commands for file paths, hashes, open ports, and scheduled tasks. Doing this one by one took too much time.
